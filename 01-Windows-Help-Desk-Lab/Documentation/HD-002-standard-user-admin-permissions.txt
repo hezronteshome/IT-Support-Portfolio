@@ -1,0 +1,27 @@
+Ticket ID: HD-002
+Title: Standard User Unable to Perform Administrative Task
+User: Jordan Lee (jlee)
+Computer: HELPDESK-PC01
+Priority: Low
+Status: Resolved
+
+Issue:
+Jordan Lee was unable to perform an administrative task from a standard windows account.
+
+Troubleshooting:
+1. Verified the current logged-in account using the whoami command.
+2. Verified that jlee was not a member of the local Administrators group.
+3. Attempted the administrative task using the standard account.
+4. Received an Access Denied error, confirming insufficient privileges.
+5. Used authorized administrator credentials to elevate Command Prompt.
+6. Successfully completed the administrative task after elevation.
+7. Verified the change and removed the temporary test account.
+
+Root Cause:
+The jlee account is configured as a standard user and does not have local administrator privileges.
+
+Resolution:
+Performed the required administrative action using an authorized administrator account instead of granting permanent administrator privileges to the standard user.
+
+Security Principle:
+Least privilege - users should only receive the permissions necessary to perform their job responsibilities. 

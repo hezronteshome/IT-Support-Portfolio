@@ -1,0 +1,30 @@
+Ticket ID: HD-004
+Title: User Unable to Print - Print Spooler Service Stopped
+User: Jordan Lee (jlee)
+Computer: HELPDESK-PC01
+Priority: Medium
+Status: Resolved
+
+Issue:
+Jordan Lee reported being unable to print from HELPDESK-PC01.
+
+Troubleshooting:
+1. Investigated the Windows Print Spooler service.
+2. Used PowerShell Get-Service to check the service status.
+3. Determined that the Print Spooler service was stopped.
+4. Reviewed the service configuration and status.
+5. Started the Print Spooler service using PowerShell.
+6. Ran Get-Service again to verify the service status.
+
+Root Cause:
+The Windows Print Spooler service was stopped, preventing normal printing services from operating.
+
+Resolution:
+Started the Print Spooler service and verified that its status returned to Running.
+
+Commands Used:
+Get-Service -Name Spooler
+Start-Service -Name Spooler
+
+Verification:
+Get-Service reported the Print Spooler status as Running after remediation.

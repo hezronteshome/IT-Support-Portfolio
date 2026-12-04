@@ -1,0 +1,29 @@
+Ticket ID: HD-006
+Title: Reported Slow Computer Performance
+User: Jordan Lee (jlee)
+Computer: HELPDESK-PC01
+Priority: Low
+Status: Resolved
+
+Issue:
+Jordan Lee reported that the computer was running slowly and applications were taking longer than expected to open.
+
+Troubleshooting:
+1. Opened Task Manager and reviewed system performance.
+2. Checked CPU, memory, and disk utilization.
+3. CPU utilization was approximately 13%.
+4. Memory usage was approximately 2.5 GB of 4.0 GB.
+5. Disk utilization was approximately 33%.
+6. Sorted running processes by memory usage.
+7. Identified Antimalware Service Executable, Windows Widgets, and Windows Modules Installer among the highest memory users.
+8. Determined that the observed processes were legitimate Windows components.
+9. Did not terminate system processes because resource utilization did not indicate a severe bottleneck.
+
+Root Cause:
+No single resource or process was identified as the cause of the reported slowdown. The VM has 4 GB of allocated memory, with approximately 63% in use during testing.
+
+Resolution:
+Reviewed system resource utilization and verified that CPU, memory, and disk usage were not critically high. No unnecessary system processes were terminated.
+
+Verification:
+Task Manager showed no sustained CPU, memory, or disk utilization near maximum capacity during the investigation.

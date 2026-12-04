@@ -1,0 +1,30 @@
+Ticket ID: Hd-003
+Title: User Unable to Access Finance Department Folder
+User: Jordan Lee (jlee)
+Computer: HELPDESK-PC01
+Priority: Medium
+Status: Resolved
+
+Issue:
+Jordan Lee reported being unable to access the Finance department folder at C:\CompanyData\Finance.Windows displayed a permissions error when the user attempted to open the folder.
+
+Troubleshooting:
+1. Verified the affected user account as HELPDESK-PC01\jlee.
+2. Reproduced the issue by attempting to access the Finance folder.
+3. Reviewed the folder's NTFS permissions.
+4. Used icacls to inspect the folder's access control entries.
+5. Determined that jlee did not have sufficient permissions to access the Finance folder.
+6. Added jlee to the Finance folder permissions.
+7. Granted Modify permission instead of Full Control.
+8. Logged back into jlee verified access to the folder.
+9. Modified and saved Quarterly-Budget.txt to confirm write access.
+
+Root Cause:
+The jlee account did not have the required NTFS permissions for the Finance folder.
+
+Resolution:
+Granted jlee Modify permission to C:\CompanyData\Financce. Verified that the user could open, edit, save, and reopen he Finance document successfully.
+
+Security Principle:
+Least privilege - the user received the permissions necessary to perform their work without being granted Full Control or administrator privileges.
+

@@ -1,0 +1,28 @@
+Ticket ID: HD-005
+Title: Reported Unexpected Computer Restart
+User: Jordan Lee (jlee)
+Computer: HELPDESK-PC01
+Priority: Medium
+Status: Resolved
+
+Issue:
+Jordan Lee reported that the computer restarted unexpectedly.
+
+Troubleshooting:
+1. Opened Event Viewer.
+2. Navigated to Windows Logs > System.
+3. Filtered the System log for shutdown and restart Event IDs.
+4. Reviewed events including Event ID 1074.
+5. Identified Event ID 1074 with source USER32.
+6. Reviewed the event details and determined that the shutdown was initiated normally.
+7. Checked for Event IDs 41 and 6008, which can indicate an unexpected shutdown.
+8. No Event ID 41 or 6008 was found.
+
+Root Cause:
+No unexpected shutdown was confirmed. Available Windows event logs showed a normal initiated shutdown.
+
+Resolution:
+Verified the shutdown history using Windows Event Viewer. No evidence of an unexpected shutdown was found in the reviewed logs.
+
+Verification:
+Event Viewer showed Event ID 1074 (USER32) corresponding to a normal shutdown and no Event ID 41 or 6008 indicating an unexpected shutdown.
