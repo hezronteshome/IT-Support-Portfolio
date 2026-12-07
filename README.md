@@ -15,6 +15,8 @@ I am building hands-on experience in IT support, systems administration, network
 - DNS and TCP/IP
 - User Account Administration
 - NTFS Permissions
+- Group Policy
+- PowerShell Remoting / WinRM
 - Oracle VirtualBox
 - Technical Troubleshooting
 - Help Desk Documentation
@@ -23,8 +25,8 @@ I am building hands-on experience in IT support, systems administration, network
 
 | Project | Status |
 | --- | --- |
-| Windows 11 Help Desk Lab | Completed |
-| Active Directory and Windows Server Lab | In Progress |
+| [Windows 11 Help Desk Lab](01-Windows-Help-Desk-Lab/) | Completed |
+| [Active Directory and Windows Server Lab](02-Active-Directory-Lab/) | Completed |
 | Networking Troubleshooting Lab | Planned |
 | Help Desk Ticket Simulation | Planned |
 | Microsoft 365 Support Lab | Planned |
